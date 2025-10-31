@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# App-specific data files
+*.json
+tasks.json
+recent_docs.json
+recent_communications.json
+flashcards.json
+study_sessions.json
+recent_queries.json
+recent_analyses.json
+experiment_logs.json
+
+# Configuration (sensitive data)
+config.yaml
+
+# Visualizations
+*.png
+*.jpg
+*.pdf
+visualization_*.png
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.cursor/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
